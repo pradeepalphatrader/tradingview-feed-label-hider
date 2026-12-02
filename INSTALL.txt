@@ -1,0 +1,12 @@
+Comet / Chrome installation:
+1. Open chrome://extensions
+2. Enable Developer mode.
+3. Click Load unpacked.
+4. Select this tradingview-feed-label-hider folder (extract the ZIP first).
+5. Reload TradingView chart tabs.
+
+Hides only the exact English labels Get primary feed and Indicative data.
+Runs only on TradingView chart URLs. No network requests, accounts, or tracking.
+Does not upgrade, unlock, or change the data feed or subscription.
+To restore labels: disable this extension and reload the chart.
+TradingView markup changes may require an extension update.
